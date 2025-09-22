@@ -1,0 +1,10 @@
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints
+Untitled*-checkpoint.ipynb
+# all model files
+EarlyStopping_BestModel.keras
+# All csv files
+*.csv
+# Additional files
+Untitled1.ipynb
+
